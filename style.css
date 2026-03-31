@@ -140,6 +140,7 @@ h2 {
   font-size: 24px;
   font-weight: bold;
   color: var(--color-ruby-vibrant);
+  padding: 7px;
 
   border-radius: 10px;
   border: 2px solid var(--color-emerald-vivid);
