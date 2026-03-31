@@ -45,3 +45,110 @@ html {
   font-style: normal;
   font-display: swap;
 }
+
+/* Custom Styling */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* || Score Board */
+.score-board {
+  background-color: var(--color-forest-deep);
+  padding-block: var(--space-block-padding);
+  padding-inline: var(--space-inline-padding);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-component);
+
+  box-shadow: 0 0 25px var(--color-amber-gold);
+}
+.score-board:hover {
+  box-shadow: 0 0 25px var(--color-aquamarine);
+}
+
+.scores-section {
+  display: flex;
+  gap: 100px;
+}
+
+.score-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-component);
+}
+
+/* || title */
+h2 {
+  font-size: 40px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: var(--color-aquamarine);
+}
+
+/* || Score */
+.score {
+  width: 155px;
+  height: 120px;
+  background-color: var(--color-obsidian);
+  color: var(--color-amber-gold);
+  font-family: "Cursed Timer ULiL", sans-serif;
+  font-size: 90px;
+
+  padding-top: 18px; /* to center the font vertically, because the font has something that looks like a bottom-margin*/
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 5px;
+}
+
+/* || points */
+.points {
+  display: flex;
+  gap: 9px;
+}
+.point {
+  font-family: "Cursed Timer ULiL", sans-serif;
+  font-size: 18px;
+  border-radius: 5px;
+  border: 2px solid var(--color-mint-frost);
+  color: var(--color-mint-frost);
+  background-color: var(--color-forest-deep);
+  padding: 7px;
+}
+.point:hover {
+  cursor: pointer;
+  background-color: var(--color-aquamarine);
+  color: var(--color-emerald-vivid);
+}
+.point:active {
+  border-color: var(--color-emerald-vivid);
+  color: var(--color-forest-deep);
+}
+
+/* || reset btn */
+.reset-btn {
+  width: 220px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--color-ruby-vibrant);
+
+  border-radius: 10px;
+  border: 2px solid var(--color-emerald-vivid);
+  background-color: var(--color-mint-frost);
+}
+
+.reset-btn:hover {
+  cursor: pointer;
+}
+.reset-btn:active {
+  background-color: var(--color-aquamarine);
+}
