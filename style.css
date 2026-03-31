@@ -14,3 +14,24 @@ html {
   margin: 0;
   padding: 0;
 }
+
+/* CSS Variables */
+:root {
+  /* Greens & Mints */
+  --color-mint-frost: #a7f3d0;
+  --color-aquamarine: #6ee7b7;
+  --color-emerald-vivid: #059669;
+  --color-forest-deep: #064e3b;
+
+  /* Accents & Neutrals */
+  --color-amber-gold: #fcd34d;
+  --color-obsidian: #080001;
+
+  /* High-Contrast Accent */
+  --color-ruby-vibrant: #e11d48;
+
+  /* Spacing */
+  --space-component: 21px;
+  --space-block-padding: 68px;
+  --space-inline-padding: 85px;
+}
