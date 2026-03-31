@@ -35,3 +35,13 @@ html {
   --space-block-padding: 68px;
   --space-inline-padding: 85px;
 }
+
+@font-face {
+  font-family: "Cursed Timer ULiL";
+  src:
+    url("./fonts/CursedTimerULiL.woff2") format("woff2"),
+    url("./fonts/CursedTimerULiL.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
