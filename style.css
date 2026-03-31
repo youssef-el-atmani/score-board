@@ -8,3 +8,9 @@ html {
 *::after {
   box-sizing: inherit;
 }
+
+/* || Remove browser default margins and paddings */
+* {
+  margin: 0;
+  padding: 0;
+}
